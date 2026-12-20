@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+mnemonic-library.json
+*.tmp
